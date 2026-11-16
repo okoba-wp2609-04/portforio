@@ -1,0 +1,335 @@
+@charset "utf-8";
+
+:root{
+    --color_base:#EEF2F6;
+    --color_main:#5D5B93;
+    --color_accent:#CE6096;
+    --color_button:#ffffff;
+    --font_heading:"Zen Kaku Gothic New";
+    --font_button:"Zen Kaku Gothic New";
+    --fontsize_nav:24px;
+    --fontsize_headingPC:32px;
+    --fontsize_button:24px;
+    --fontsize_heading3:24px;
+    --br_button:36px;
+    --mb_headingPC:20px
+}
+
+body{
+    font-family: 'Noto Sans JP',sans-serif;
+    color: var(--color_main);
+    font-size: 16px;
+    background-color: var(--color_base);
+}
+
+img{
+    width: 100%;
+}
+
+.innerWrap{
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* ★★★★★ここからトップページ */
+/* ヘッダーエリア */
+ul{
+    display: flex;
+    justify-content: end;
+    gap: 32px;
+    text-transform: uppercase;
+    font-size: var(--fontsize_nav);
+    font-family: var(--font_heading);
+}
+
+header{
+    margin: 10px auto;
+}
+
+header ul li img{
+        width: 50px;
+}
+
+header ul li:first-child::before{
+    content: url(../images/home_free.svg);
+}
+
+
+/* メインエリア */
+.hero{
+    background-color: var(--color_main);
+    margin-bottom: 120px;
+    padding: 8px 0 8px 56px;
+    height: 120px;
+}
+/* 
+h1{
+    position: relative;
+}
+
+.hero img{
+    position: absolute;
+    left: 22.75%;
+} */
+
+
+/* worksエリア */
+.works h2{
+font-size: var(--fontsize_headingPC);
+text-transform: uppercase;
+font-family: var(--font_heading);
+font-weight: bold;
+margin-bottom: var(--mb_headingPC);
+}
+
+.works p{
+    font-size: var(--fontsize_button);
+    text-transform: uppercase;
+    font-family: var(--font_button);
+    color: var(--color_button);
+    text-align: center;
+    margin-top: 80px;
+    font-weight: bold;
+}
+
+.works p a{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+}
+
+.worksDetail{
+    display: grid;
+    grid-template-rows: repeat(2,50%);
+    grid-template-columns: repeat(3,1fr);
+}
+
+.thumbnail01{
+    grid-row: 1 / 2;
+    grid-column: 1 / 3;
+    width: 100%;
+}
+.thumbnail02{
+    grid-row: 1 / 3;
+    grid-column: 3 / 4;
+    height: 100%;
+}
+
+.thumbnail03{
+    grid-row: 2 / 3;
+    grid-column: 1 / 3;
+    width: 100%;
+}
+
+/* .worksDetail img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+} */
+
+/* コンテンツを左右の配置にしてバランス調整 */
+.mainContents{
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.works{
+    width: 59.5%;
+}
+
+
+
+/* profileエリア */
+.profile h2{
+    font-size: var(--fontsize_headingPC);
+    text-transform: uppercase;
+    font-family: var(--font_heading);
+    font-weight: bold;
+    margin-bottom: var(--mb_headingPC);
+}
+
+.profile figure{
+    display: flex;
+}
+
+.profile p{
+    font-size: var(--fontsize_button);
+    text-transform: uppercase;
+    color: var(--color_button);
+    font-weight: bold;
+    font-family: var(--font_button);
+    margin-top: 48px;
+    text-align: right;
+    margin-bottom: var(--mb_headingPC);
+    text-align: center;
+}
+
+.profile a{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+}
+
+.profile{
+    margin-bottom: 176px;
+}
+
+.profile img{
+    width: 180px;
+}
+
+/* contactエリア */
+.contact h2{
+    font-size: var(--fontsize_headingPC);
+    font-family: var(--font_heading);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* ピンクのボタン同時に指定 */
+.accentButton{
+    font-family: var(--font_button);
+    font-size: var(--fontsize_button);
+    color: var(--color_button);
+    font-weight: bold;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.accentButton a{
+    background-color: var(--color_accent);
+    padding: 10px 10px;
+    border-radius: var(--br_button);
+}
+
+/* footer・snsエリア */
+.sns{
+    text-align: center;
+   margin-top: 200px;
+   font-size: 24px;
+   font-family: 'Noto Sans JP';
+   font-weight: 400;
+}
+
+footer{
+    text-align: center;
+    margin-top: 32px;
+}
+
+
+
+
+/* ★★★★★ここからPROFFILEページ */
+
+.profileTop{
+    display: flex;
+}
+
+.profileTop p{
+    font-weight: 500;
+    font-size: var(--fontsize_nav);
+}
+
+main img{
+    width: 180px;
+}
+
+main h2{
+    font-size: var(--fontsize_headingPC);
+    font-family: var(--font_heading);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.profileAbout{
+    display: flex;
+}
+
+.profileAbout h3{
+    font-size: var(--fontsize_heading3);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+main h3{
+    font-size: var(--fontsize_heading3);
+    font-weight: 500;
+}
+
+.profileDetail{
+    display: flex;
+}
+
+/* ここまで */
+
+
+
+/* ★★★★ここからWORKSページ */
+.worksHeading{
+    display: flex;
+    align-items: end;
+}
+
+.worksHeading h2{
+    margin-right: 7%;
+}
+
+.newWorks{
+    display: flex;
+    margin-top: 24px;
+}
+
+.recentlyWorks{
+    display: flex;
+    gap: 24px;
+    margin: 0 auto;
+    }
+
+.newworksDetail{
+    margin-left: 24px;
+}
+
+.worksCard{
+    margin-top: 88px;
+    border: 1px solid #581C87;
+    border-radius: 24px;
+    padding: 24px;
+    flex: 1;
+}
+
+.worksCard p{
+    margin-bottom: 1rem;
+}
+
+.moreButton{
+    margin: 96px 0 72px 0;
+}
+
+
+/* ここまで */
+
+
+/* ★★★★ここからcontact */
+.contactHeading{
+    display: flex;
+    align-items: end;
+}
+
+form{
+    margin: 0 auto;
+}
+
+input[type="text"],input[type="email"],textarea{
+    background-color: #ffffff;
+    margin: 8px 0 16px;
+    padding: 4px 8px;
+}
+
+input[type="submit"]{
+    background-color: var(--color_accent);
+    padding: 10px;
+    text-transform: uppercase;
+    border-radius: 36px;
+    margin-bottom: 72px;
+}
