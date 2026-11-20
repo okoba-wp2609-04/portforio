@@ -20,6 +20,7 @@ body{
     color: var(--color_main);
     font-size: 16px;
     background-color: var(--color_base);
+    line-height: 1.2;
 }
 
 img{
@@ -27,9 +28,28 @@ img{
 }
 
 .innerWrap{
+    max-width: 960px;
     width: 80%;
     margin: 0 auto;
 }
+
+/* ボタン */
+.mainButton:hover{
+    background-color: var(--color_accent);
+    transition-property: background-color;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+    transition-delay: 0ms;
+}
+
+.accentButton:hover{
+    opacity: 0.5;
+    transition-property: opacity;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+    transition-delay: 0ms;
+}
+
 
 /* ★★★★★ここからトップページ */
 /* ヘッダーエリア */
@@ -42,16 +62,27 @@ ul{
     font-family: var(--font_heading);
 }
 
-header{
+nav{
     margin: 10px auto;
 }
 
-header ul li img{
+/* header ul li img{
         width: 50px;
+} */
+
+header ul li{
+    position: relative;
 }
+
 
 header ul li:first-child::before{
     content: url(../images/home_free.svg);
+    position: absolute;
+    width: 24px;
+    left: -30px;
+    top: 2px;
+    color: var(--color_main);
+
 }
 
 
@@ -220,7 +251,7 @@ footer{
 
 
 
-/* ★★★★★ここからPROFFILEページ */
+/* ★★★★★ここからPROFILEページ */
 
 .profileTop{
     display: flex;
@@ -244,12 +275,17 @@ main h2{
 
 .profileAbout{
     display: flex;
+    background-color: #ffffff;
+    border-radius: 32px;
+    margin: 32px 0 88px 0;
+    padding: 1rem;
 }
 
 .profileAbout h3{
     font-size: var(--fontsize_heading3);
     font-weight: 500;
     text-transform: uppercase;
+    margin-bottom: 1.5rem;
 }
 
 main h3{
@@ -259,7 +295,22 @@ main h3{
 
 .profileDetail{
     display: flex;
+    color: #000000;
 }
+
+.profileLeft, .profileRight{
+    width: 50%;
+}
+
+.profileDetail p{
+    margin-bottom: 88px;
+}
+
+.profileDetail h3{
+    margin-bottom: 1.5rem;
+}
+
+
 
 /* ここまで */
 
@@ -318,12 +369,18 @@ main h3{
 
 form{
     margin: 0 auto;
+    text-align: center;
 }
 
 input[type="text"],input[type="email"],textarea{
     background-color: #ffffff;
-    margin: 8px 0 16px;
+    margin: 8px 0 32px;
     padding: 4px 8px;
+    width: 50%;
+}
+
+textarea{
+    height: 157px;
 }
 
 input[type="submit"]{
@@ -333,3 +390,11 @@ input[type="submit"]{
     border-radius: 36px;
     margin-bottom: 72px;
 }
+
+.contactHeading{
+    margin-bottom: 56px;
+}
+
+/* form p{
+    text-align: left;
+} */
