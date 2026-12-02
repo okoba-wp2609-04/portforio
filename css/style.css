@@ -42,7 +42,7 @@ img{
     transition-delay: 0ms;
 }
 
-.accentButton:hover{
+.accentButton:hover  , .listButton:hover::after{
     opacity: 0.5;
     transition-property: opacity;
     transition-duration: 200ms;
@@ -360,6 +360,53 @@ main h3{
 
 /* ここまで */
 
+
+/* ★★★★WORKSdetailページ */
+.detailMain{
+    display: flex;
+}
+
+.detailText h2{
+    color: var(--color_accent);
+    margin-bottom: 48px;
+}
+
+.detailMain h3{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.detailMain p{
+    margin-bottom: 32px;
+}
+
+.listButton p{
+    font-size: 24px;
+}
+
+.listButton{
+    margin-top: 120px;
+    position: relative;
+    pointer-events: none;
+}
+
+.listButton::after{
+    content:'→';
+    position: absolute;
+    left: 160px;
+    bottom: -12px;
+    display: inline-block;
+    color: #ffffff;
+    background-color: var(--color_accent);
+    padding: 10px;
+    border-radius: 36px;
+
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+
+/* ここまで */
 
 /* ★★★★ここからcontact */
 .contactHeading{
