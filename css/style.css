@@ -86,7 +86,7 @@ header ul li:first-child::before{
 }
 
 
-/* メインエリア */
+/* ヒーローエリア */
 .hero{
     background-color: var(--color_main);
     margin-bottom: 120px;
@@ -106,10 +106,10 @@ h1{
 
 /* worksエリア */
 .works h2{
-font-size: var(--fontsize_headingPC);
+/* font-size: var(--fontsize_headingPC);
 text-transform: uppercase;
 font-family: var(--font_heading);
-font-weight: bold;
+font-weight: bold; */
 margin-bottom: var(--mb_headingPC);
 }
 
@@ -178,6 +178,9 @@ margin-bottom: var(--mb_headingPC);
     text-transform: uppercase;
     font-family: var(--font_heading);
     font-weight: bold;
+}
+
+.profile h2{
     margin-bottom: var(--mb_headingPC);
 }
 
@@ -213,10 +216,10 @@ margin-bottom: var(--mb_headingPC);
 
 /* contactエリア */
 .contact h2{
-    font-size: var(--fontsize_headingPC);
+    /* font-size: var(--fontsize_headingPC);
     font-family: var(--font_heading);
     text-transform: uppercase;
-    font-weight: bold;
+    font-weight: bold; */
 }
 
 /* ピンクのボタン同時に指定 */
