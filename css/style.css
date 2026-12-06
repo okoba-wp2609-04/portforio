@@ -29,11 +29,23 @@ img{
 
 .innerWrap{
     max-width: 960px;
-    width: 80%;
+    width: 85%;
     margin: 0 auto;
 }
 
 /* ボタン */
+/* 装飾同時指定 */
+.mainButton{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+    display: block;
+    width: 264px;
+    margin: 0 auto;
+}
+
+
+/* hover */
 .mainButton:hover{
     background-color: var(--color_accent);
     transition-property: background-color;
@@ -90,7 +102,7 @@ header ul li:first-child::before{
 .hero{
     background-color: var(--color_main);
     margin-bottom: 120px;
-    padding: 8px 0 8px 56px;
+    padding: 20px 0 8px 56px;
     height: 120px;
 }
 /* 
@@ -105,6 +117,15 @@ h1{
 
 
 /* worksエリア */
+/* 下層ページ共通見出し同時に指定 */
+.heading{
+    font-size: clamp(1.5rem, 1.2105rem + 1.0526vw, 2rem);
+    text-transform: uppercase;
+    font-family: var(--font_heading);
+    font-weight: bold;
+}
+
+
 .works h2{
 /* font-size: var(--fontsize_headingPC);
 text-transform: uppercase;
@@ -124,61 +145,57 @@ margin-bottom: var(--mb_headingPC);
 }
 
 .works p a{
-    background-color: var(--color_main);
+    /* background-color: var(--color_main);
     border-radius: var(--br_button);
-    padding: 10px 10px;
+    padding: 10px 10px; */
 }
 
 .worksDetail{
     display: grid;
-    grid-template-rows: repeat(2,50%);
+    grid-template-rows: repeat(3,1fr);
     grid-template-columns: repeat(3,1fr);
+    height: 420px;
 }
 
 .thumbnail01{
     grid-row: 1 / 2;
     grid-column: 1 / 3;
-    width: 100%;
+    height: 100%;
 }
 .thumbnail02{
+    grid-row: 2 / 3;
+    grid-column: 1 / 3;
+    margin: auto;
+}
+
+.thumbnail03{
     grid-row: 1 / 3;
     grid-column: 3 / 4;
     height: 100%;
 }
 
-.thumbnail03{
-    grid-row: 2 / 3;
+.thumbnail04{
+    grid-row: 3 / 4;
     grid-column: 1 / 3;
     width: 100%;
 }
-
-/* .worksDetail img{
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-} */
 
 /* コンテンツを左右の配置にしてバランス調整 */
 .mainContents{
     display: flex;
     margin: 0 auto;
     justify-content: space-between;
+    gap: clamp(1.875rem, -11.2739rem + 25.5319vw, 7.875rem);
 }
 
-.works{
-    width: 59.5%;
+.works , .mainRight{
+    width: 50%;
 }
+
 
 
 
 /* profileエリア */
-/* 下層ページ共通見出し同時に指定 */
-.heading{
-    font-size: var(--fontsize_headingPC);
-    text-transform: uppercase;
-    font-family: var(--font_heading);
-    font-weight: bold;
-}
 
 .profile h2{
     margin-bottom: var(--mb_headingPC);
@@ -201,9 +218,9 @@ margin-bottom: var(--mb_headingPC);
 }
 
 .profile a{
-    background-color: var(--color_main);
+    /* background-color: var(--color_main);
     border-radius: var(--br_button);
-    padding: 10px 10px;
+    padding: 10px 10px; */
 }
 
 .profile{
@@ -211,8 +228,9 @@ margin-bottom: var(--mb_headingPC);
 }
 
 .profile img{
-    width: 180px;
+    width: clamp(8.1875rem, 6.4145rem + 6.4474vw, 11.25rem);
 }
+
 
 /* contactエリア */
 .contact h2{
@@ -254,6 +272,71 @@ footer{
 
 
 
+/* TOPページレスポンシブ */
+@media (max-width:824px){
+    /* 縦並び配置 */
+    .mainContents{
+        flex-direction: column;
+        gap: 80px;
+    }
+
+    /* 共通見出し中央配置 */
+    .heading{
+        text-align: center;
+    }
+
+    /* 表示順変更 */
+    .mainRight{
+        display: contents;
+    }
+
+    .works{
+        /* かけたプロパティリセット */
+        all: unset;
+        order: 2;
+        }
+    .profile{
+        order: 1;
+    }
+    .contact{
+        order: 3;
+    }
+    
+    
+    .profile , .works{
+        margin: 0 auto;
+    }
+
+
+
+    
+
+
+    /* Worksエリア */
+    .worksDetail{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    
+    .works p{
+        margin: 48px auto 0;
+    }
+
+    .worksDetail img{
+        width: 100%;
+    }
+
+    /* contact~SNS */
+    .sns{
+        margin: 88px auto 184px;
+    }
+}
+    
+
+
+
+
 
 /* ★★★★★ここからPROFILEページ */
 
@@ -263,7 +346,7 @@ footer{
 
 .profileTop p{
     font-weight: 500;
-    font-size: var(--fontsize_nav);
+    font-size: clamp(1rem, 0.7105rem + 1.0526vw, 1.5rem);
 }
 
 main img{
@@ -315,6 +398,37 @@ main h3{
 }
 
 
+/* PROFILEページレスポンシブ */
+@media (max-width:824px){
+    /* 縦並び */
+    .profileDetail{
+        display: block;
+        }
+
+        .profileLeft , .profileRight{
+            display: inline;
+            text-align: center;
+        }
+
+     /* 自己紹介メインエリア */
+        .profileAbout{
+            flex-direction: column;
+        }
+
+        .profileAbout img {
+            margin: 0 auto;
+           
+        }
+        .profileText{
+             text-align: center;
+        }
+
+    .profileTop p{
+        margin-bottom: 64px;
+        }
+}
+
+
 
 /* ここまで */
 
@@ -333,6 +447,8 @@ main h3{
 .newWorks{
     display: flex;
     margin-top: 24px;
+    gap: 24px;
+    /* justify-content: space-between; */
 }
 
 .recentlyWorks{
@@ -343,6 +459,17 @@ main h3{
 
 .newworksDetail{
     margin-left: 24px;
+}
+
+.newWorks img{
+    width: 40%;
+}
+
+.newworksDate{
+    margin-bottom: 48px;
+}
+.newworksDetail h3{
+    margin-bottom: 1rem;
 }
 
 .worksCard{
@@ -359,6 +486,33 @@ main h3{
 
 .moreButton{
     margin: 96px 0 72px 0;
+}
+
+
+/* WORKSページレスポンシブ */
+@media (max-width:824px){
+    .newWorks{
+        flex-direction: column;
+    }
+    .newWorks img{
+        margin: 0 auto;
+    }
+    .newworksDetail{
+        text-align: center;
+    }
+
+
+    /* WORKSカード */
+    .recentlyWorks{
+        flex-direction: column;
+    }
+    .worksCard p{
+        text-align: center;
+    }
+    .worksCard img{
+        display: block;
+        margin: 0 auto;
+    }
 }
 
 
