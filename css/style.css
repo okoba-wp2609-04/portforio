@@ -98,12 +98,29 @@ header ul li:first-child::before{
 }
 
 
+header img{
+    width: 48px;
+    display: block;
+    margin-left: auto;
+    position: relative;
+    
+}
+
+#hamburgerIcon{
+    top: 64px;
+    display: none;
+}
+
 /* ヒーローエリア */
 .hero{
     background-color: var(--color_main);
     margin-bottom: 120px;
     padding: 20px 0 8px 56px;
     height: 120px;
+}
+
+.hero img{
+    
 }
 /* 
 h1{
@@ -317,6 +334,7 @@ footer{
         display: flex;
         flex-direction: column;
         gap: 16px;
+        height: unset;
     }
     
     .works p{
@@ -609,3 +627,58 @@ input[type="submit"]{
 /* form p{
     text-align: left;
 } */
+
+
+/* ハンバーガーメニュー */
+
+.hamburger {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 80dvh;
+  background: #fff;
+  z-index: 50;
+  /* 画面の右外側に隠して操作も無効化しておく */
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.3s ease, visibility 0.3s ease;
+}
+
+
+.hamburger.is-open {
+  transform: translateX(0);
+  visibility: visible;
+  transition: transform 0.3s;
+}
+
+.hamburgerList{
+    flex-direction: column;
+    padding: 16px 0 0 8px;
+}
+
+/* ハンバーガーレスポンシブ */
+@media (max-width:824px){
+    #hamburgerIcon{
+        display: block;
+    }
+
+
+    header ul li:first-child::before{
+        display: none;
+    }
+
+    .pcHeader{
+        display: none;
+    }
+
+    .cancel{
+       position: absolute;
+       right: 16px;
+       top: 8px;
+       display: inline-block;
+       background-color: var(--color_main);
+       -webkit-mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
+       mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
+    }
+}
