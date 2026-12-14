@@ -248,6 +248,10 @@ margin-bottom: var(--mb_headingPC);
     width: clamp(8.1875rem, 6.4145rem + 6.4474vw, 11.25rem);
 }
 
+.profile figcaption{
+    margin: auto 0;
+}
+
 
 /* contactエリア */
 .contact h2{
@@ -271,6 +275,8 @@ margin-bottom: var(--mb_headingPC);
     background-color: var(--color_accent);
     padding: 10px 10px;
     border-radius: var(--br_button);
+    display: inline-block;
+    width: 264px;
 }
 
 /* footer・snsエリア */
@@ -300,6 +306,7 @@ footer{
     /* 共通見出し中央配置 */
     .heading{
         text-align: center;
+        margin-top: 64px;
     }
 
     /* 表示順変更 */
@@ -442,7 +449,7 @@ main h3{
         }
 
     .profileTop p{
-        margin-bottom: 64px;
+        margin-top: 120px;
         }
 }
 
@@ -459,7 +466,7 @@ main h3{
 }
 
 .worksHeading h2{
-    margin-right: 7%;
+    margin-right: clamp(0.0625rem, 10.9211vw - 2.9408rem, 5.25rem);
 }
 
 .newWorks{
@@ -513,10 +520,25 @@ main h3{
         flex-direction: column;
     }
     .newWorks img{
+        display: block;
         margin: 0 auto;
     }
     .newworksDetail{
         text-align: center;
+    }
+
+    .worksHeading{
+        display: block;
+        text-align: center;
+    }
+    
+    /* PC版のレイアウトリセット */
+    .worksHeading h2{
+        margin-right: unset;
+    }
+    
+    .newworksDetail{
+        margin-left: unset;
     }
 
 
@@ -569,7 +591,7 @@ main h3{
 .listButton::after{
     content:'→';
     position: absolute;
-    left: 160px;
+    left: 12px;
     bottom: -12px;
     display: inline-block;
     color: #ffffff;
@@ -585,6 +607,23 @@ main h3{
 .detailMain img{
     object-fit: contain;
     margin: 0 24px;
+}
+
+/* WorksDetailレスポンシブ */
+@media (max-width:824px){
+    .detailMain{
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .detailMain img{
+        display: block;
+        margin: 32px auto 24px;
+    }
+
+    .worksBackBtn{
+        text-align: center;
+    }
 }
 
 
@@ -618,11 +657,20 @@ input[type="submit"]{
     text-transform: uppercase;
     border-radius: 36px;
     margin-bottom: 72px;
+    width: 180px;
 }
 
 .contactHeading{
     margin-bottom: 56px;
 }
+
+@media (max-width:824px){
+    .contactHeading{
+        display: block;
+        text-align: center;
+    }
+}
+
 
 /* form p{
     text-align: left;
@@ -681,4 +729,15 @@ input[type="submit"]{
        -webkit-mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
        mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
     }
+
+    .hamburger_sub{
+        color: var(--color_accent);
+    }
+
+
+    /* 共通パーツレスポンシブ */
+    /* 見出しの上のテキスト */
+    .headingText{
+        margin: 1rem 0 3rem 0;
+        }
 }

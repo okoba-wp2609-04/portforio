@@ -17,7 +17,7 @@
 </head>
 <body>
     <header class="innerWrap">
-        <nav>
+        <nav class="pcHeader">
             <ul>
                 <li><a href="index.html">home</a></li>
                 <li><a href="profile.html">profile</a></li>
@@ -25,6 +25,21 @@
                 <li><a href="contact.html">contact</a></li>
             </ul>
         </nav>
+
+        <img id="hamburgerIcon" src="images/hamburger_sub.svg" alt="ハンバーガーメニューのアイコン">
+            
+            <nav id="hamburger" class="hamburger">
+                    <ul class="hamburgerList">
+                <li><a href="index.html">home</a></li>
+                <li><a href="profile.html">profile</a></li>
+                <li><a href="works.html">works</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+
+            <img id="cancel" class="cancel" src="images/やや太いバツのアイコン3.svg" alt="閉じるアイコンのボタン">
+                    
+            </nav>
+
     </header>
 
 
@@ -47,11 +62,20 @@
             </div>
         </div>
 
-        <p>他の制作作品も見る</p>
+        <p class="worksBackBtn">他の制作作品も見る
         <a class="listButton" href="works.html"></a>
+        </p>
 
 
     </main>
+
+    <footer>
+        <small>© 2026 Rikako Ohkoba</small>
+    </footer>
+
+
+    <script src="./js/hamburger.js"></script>
+
     
 </body>
 </html>
