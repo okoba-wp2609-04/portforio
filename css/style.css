@@ -111,6 +111,10 @@ header img{
     display: none;
 }
 
+.pcHeader ul li:hover{
+    border-bottom: 1px solid var(--color_main);
+}
+
 /* ヒーローエリア */
 .hero{
     background-color: var(--color_main);
@@ -119,9 +123,9 @@ header img{
     height: 120px;
 }
 
-.hero img{
+/* .hero img{
     
-}
+} */
 /* 
 h1{
     position: relative;
@@ -161,17 +165,17 @@ margin-bottom: var(--mb_headingPC);
     font-weight: bold;
 }
 
-.works p a{
-    /* background-color: var(--color_main);
+/* .works p a{
+    background-color: var(--color_main);
     border-radius: var(--br_button);
-    padding: 10px 10px; */
-}
+    padding: 10px 10px;
+} */
 
 .worksDetail{
     display: grid;
-    grid-template-rows: repeat(3,1fr);
-    grid-template-columns: repeat(3,1fr);
-    height: 420px;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-columns: repeat(2,1fr);
+    /* height: 420px; */
 }
 
 .thumbnail01{
@@ -234,11 +238,11 @@ margin-bottom: var(--mb_headingPC);
     text-align: center;
 }
 
-.profile a{
-    /* background-color: var(--color_main);
+/* .profile a{
+    background-color: var(--color_main);
     border-radius: var(--br_button);
-    padding: 10px 10px; */
-}
+    padding: 10px 10px;
+} */
 
 .profile{
     margin-bottom: 176px;
@@ -254,12 +258,12 @@ margin-bottom: var(--mb_headingPC);
 
 
 /* contactエリア */
-.contact h2{
-    /* font-size: var(--fontsize_headingPC);
+/* .contact h2{
+    font-size: var(--fontsize_headingPC);
     font-family: var(--font_heading);
     text-transform: uppercase;
-    font-weight: bold; */
-}
+    font-weight: bold;
+} */
 
 /* ピンクのボタン同時に指定 */
 .accentButton{
@@ -280,12 +284,23 @@ margin-bottom: var(--mb_headingPC);
 }
 
 /* footer・snsエリア */
-.sns{
+.snsHeading{
     text-align: center;
-   margin-top: 200px;
-   font-size: 24px;
+    font-size: 24px;
    font-family: 'Noto Sans JP';
    font-weight: 400;
+}
+
+.snsArea{
+    display: flex;
+    gap: 1rem;
+    margin-top: 200px;
+    justify-content: center;
+    align-items: end;
+}
+
+.snsArea p{
+    border-bottom: 1px solid var(--color_main);
 }
 
 footer{
