@@ -112,7 +112,7 @@ header img{
 }
 
 .pcHeader ul li:hover{
-    border-bottom: 1px solid var(--color_main);
+    opacity: 0.6;
 }
 
 /* ヒーローエリア */
@@ -144,6 +144,7 @@ h1{
     text-transform: uppercase;
     font-family: var(--font_heading);
     font-weight: bold;
+    margin-top: 32px;
 }
 
 
@@ -387,10 +388,12 @@ footer{
 .profileTop p{
     font-weight: 500;
     font-size: clamp(1rem, 0.7105rem + 1.0526vw, 1.5rem);
+   display: inline-block;
+   margin: auto 0 0 40px;
 }
 
 main img{
-    width: 180px;
+    width: clamp(5rem, 3.0099rem + 7.2368vw, 8.4375rem);
 }
 
 main h2{
@@ -437,6 +440,10 @@ main h3{
     margin-bottom: 1.5rem;
 }
 
+.profileText p{
+    word-break: auto-phrase;
+}
+
 
 /* PROFILEページレスポンシブ */
 @media (max-width:824px){
@@ -463,8 +470,13 @@ main h3{
              text-align: center;
         }
 
+        .profileTop{
+            flex-direction: column;
+        }
+
     .profileTop p{
-        margin-top: 120px;
+        margin: 1rem auto 0;
+
         }
 }
 
@@ -518,6 +530,7 @@ main h3{
     border-radius: 24px;
     padding: 24px;
     flex: 1;
+    background-color: #ffffff;
 }
 
 .worksCard p{
@@ -677,6 +690,7 @@ input[type="submit"]{
 
 .contactHeading{
     margin-bottom: 56px;
+    gap: clamp(0.0625rem, 10.9211vw - 2.9408rem, 5.25rem);
 }
 
 @media (max-width:824px){
