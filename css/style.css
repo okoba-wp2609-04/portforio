@@ -117,7 +117,8 @@ header img{
     display: none;
 }
 
-.pcHeader ul li:hover{
+/* ヘッダーと404ページのリンクのホバー同時設定 */
+.pcHeader ul li:hover , .homeLink:hover{
     opacity: 0.6;
 }
 
@@ -811,11 +812,15 @@ input[type="submit"]{
 
 
 
-/* プライバシーポリシーページ */
-.privacyMain{
+/* プライバシーポリシーページ・404ページ */
+
+/* 共通設定(本文) */
+.privacyMain , .notfoundMain{
     color: var(--color_subText);
     margin-bottom: 120px;
 }
+
+/* プライバシーポリシーページ */
 
 .privacyMain h2{
     color: var(--color_main);
@@ -832,4 +837,21 @@ input[type="submit"]{
 
 .privacyMain img{
     margin-bottom: 64px;
+}
+
+.notfoundText{
+    margin: 32px 0;
+}
+
+.homeLink{
+    color: var(--color_main);
+    font-weight: 500;
+    margin: 1rem;
+    font-size: 20px;
+}
+
+@media (max-width:824px){
+    .homeLink{
+        text-align: center;
+    }
 }
