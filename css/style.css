@@ -829,3 +829,7 @@ input[type="submit"]{
 .privacyMain p{
     margin-bottom: 24px;
 }
+
+.privacyMain img{
+    margin-bottom: 64px;
+}
