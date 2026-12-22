@@ -855,3 +855,9 @@ input[type="submit"]{
         text-align: center;
     }
 }
+
+/* カレント表示 */
+
+.pcHeader ul li .is_current{
+    color: var(--color_subText);
+}
