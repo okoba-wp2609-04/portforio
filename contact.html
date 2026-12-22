@@ -54,13 +54,17 @@
 
 
         <form action="">
-          <p>お名前<br>
-            <input type="text" name="name"></p>
-          <p>ご連絡先(メールアドレス)<br>
-             <input type="email" name="email"></p>
-          <p>ご連絡内容 <br>
-            <textarea name="contacttext" id=""></textarea></p>
-          <p><input class="accentButton" type="submit" value="Send"></p>
+          <label for="name">お名前</label>
+            <input type="text" name="name" id="name">
+
+          <label for="email">ご連絡先(メールアドレス)</label>
+             <input type="email" name="email" id="email">
+             
+          <label for="contacttext">ご連絡内容</label>
+            <textarea name="contacttext" id="contacttext"></textarea>
+
+          <div><input class="accentButton" type="submit" value="Send"></div>
+
         </form>
 
         <div class="snsArea contactSNS">

@@ -702,6 +702,10 @@ form{
     text-align: center;
 }
 
+label{
+    display: block;
+}
+
 input[type="text"],input[type="email"],textarea{
     background-color: #ffffff;
     margin: 8px 0 32px;
