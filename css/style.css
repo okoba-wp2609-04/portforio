@@ -535,6 +535,11 @@ main h3{
 
 .newworksDetail{
     margin-left: 24px;
+    flex: 1;
+}
+
+.newWorks a{
+    flex: 1;
 }
 
 .tag{
@@ -547,7 +552,9 @@ main h3{
 }
 
 .newWorks img{
-    width: 40%;
+    /* width: 40%; */
+    object-fit: contain;
+    height: 100%;
 }
 
 .newworksDate{
